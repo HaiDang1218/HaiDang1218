@@ -19,5 +19,5 @@ I'm interested in applying AI and data to real business problems, especially in 
 
 ## 📫 Contact
 
-- LinkedIn: [your-linkedin-url](https://www.linkedin.com/in/your-linkedin-url)
-- Email: your-email@example.com
+- LinkedIn: https://www.linkedin.com/in/dannguyen0102/
+- Email: dhnguy85@cougarnet.uh.edu

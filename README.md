@@ -1,4 +1,4 @@
-# Hi, I'm Daniel (Nguyễn Hải Đăng) 👋
+# Hi, I'm Daniel (Hai Dang Nguyen) 👋
 
 MIS student with a Finance minor at the **University of Houston, C. T. Bauer College of Business**.
 I'm interested in applying AI and data to real business problems, especially in **finance**, **aerospace**, and **healthcare**.
